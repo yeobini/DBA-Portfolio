@@ -4,6 +4,9 @@
 
 이 프로젝트에서는 MySQL을 기반으로 데이터베이스 구축, 운영, 성능 튜닝, 백업 및 복구, Replication, Migration 등을 직접 실습하며 기록합니다.
 
+대용량 데이터(976만 건) 기반 인덱스 튜닝은
+[mysql-performance-tuning](https://github.com/yeobini/mysql-performance-tuning)
+레포에서 별도로 다룹니다.
 ---
 
 ## 🎯 Project Goal
