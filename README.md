@@ -7,6 +7,7 @@
 대용량 데이터(976만 건) 기반 인덱스 튜닝은
 [mysql-performance-tuning](https://github.com/yeobini/mysql-performance-tuning)
 레포에서 별도로 다룹니다.
+
 ---
 
 ## 🎯 Project Goal
