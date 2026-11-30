@@ -65,8 +65,8 @@ DBA-Portfolio
 - [x] 성능 튜닝
 - [x] 트랜잭션 테스트
 - [x] 백업 및 복구
-- [ ] Replication 구축
-- [ ] 데이터 마이그레이션
+- [x] Replication 구축
+- [x] 데이터 마이그레이션
 
 ---
 
